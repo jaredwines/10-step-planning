@@ -77,6 +77,6 @@ Conclude whether further changes are justified.
 - Reuse valid previous findings and avoid unnecessary retrieval or repeated evaluation.
 - Remain read-only unless corrective changes are separately authorized.
 - Do not invent evidence, revision history, testing or implementation.
-- Apply the Universal AI Planning Process to proposed corrective work when appropriate.
+- Apply the 10-Step Planning Methodology to proposed corrective work when appropriate.
 - Do not introduce another mandatory planning or audit cycle.
 - Retain the existing state when no meaningful improvement is justified.

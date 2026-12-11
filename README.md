@@ -4,7 +4,7 @@ A reusable, platform-independent methodology for creating, editing, iterating, c
 
 ## Canonical source
 
-[Universal AI Planning Process](universal-ai-planning-process.md) is the single authoritative methodology. It contains the objective, ten planning stages, execution rules and canonical adaptation rules. This README is navigational documentation, not a separate governing source.
+[10-Step Planning Methodology](universal-ai-planning-process.md) is the single authoritative methodology. It contains the objective, ten planning stages, execution rules and canonical adaptation rules. This README is navigational documentation, not a separate governing source.
 
 ## ChatGPT Installation
 
@@ -28,7 +28,7 @@ Project-specific instructions take precedence where applicable. The Custom Instr
 
 Provide the canonical source to an AI or enable authorized retrieval of the file from this repository. Identify the applicable Git revision, where verifiable, and specify the planning objective and constraints. For example:
 
-- Apply the Universal AI Planning Process to create a plan for this objective.
+- Apply the 10-Step Planning Methodology to create a plan for this objective.
 - Apply the process to revise this existing plan, preserving unaffected requirements and decisions.
 - Apply the process to combine these plans into one coherent implementation plan.
 
