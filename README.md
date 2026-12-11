@@ -6,6 +6,20 @@ A reusable, platform-independent methodology for creating, editing, iterating, c
 
 [Universal AI Planning Process](universal-ai-planning-process.md) is the single authoritative methodology. It contains the objective, ten planning stages, execution rules and canonical adaptation rules. This README is navigational documentation, not a separate governing source.
 
+## ChatGPT Installation
+
+The [ChatGPT Custom Instructions](chatgpt-custom-instructions.txt) file provides a ready-to-install, source-referenced integration of the canonical methodology.
+
+1. Ensure ChatGPT has authorized GitHub access to this repository.
+2. Open `chatgpt-custom-instructions.txt` and copy its complete contents.
+3. In ChatGPT, navigate to Settings → Personalization → Custom Instructions.
+4. Merge the instructions with any existing preferences, respecting applicable character limits, and save.
+5. Test the installation in a new conversation using: "Use the 10 steps to make a plan."
+
+The methodology also supports natural-language requests to create, edit, combine, simplify and validate plans.
+
+Project-specific instructions take precedence where applicable. The Custom Instructions file is a derived integration, not a competing canonical source. Repository changes do not automatically modify installed ChatGPT settings.
+
 ## Usage
 
 Provide the canonical source to an AI or enable authorized retrieval of the file from this repository. Identify the applicable Git revision, where verifiable, and specify the planning objective and constraints. For example:
