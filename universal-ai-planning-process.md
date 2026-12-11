@@ -64,7 +64,7 @@ When combining multiple plans, reconcile their objectives, requirements, depende
 
 ## 8. Simplify
 
-Assess whether the refined plan can be simplified.
+Seek the simplest sufficient plan that meets its objectives and valid requirements. Remove unnecessary complexity and duplication, retaining complexity only where its benefits justify it.
 
 When reapplying this process to an existing plan, perform a cumulative cleanup to:
 
@@ -113,7 +113,7 @@ When execution requires additional authorization, provide a clearly labeled inte
 ## Execution Rules
 
 - Explicitly address every stage and its outcome.
-- Scale the depth of each stage to the task's complexity and risk.
+- Use the minimum sufficient planning depth, processing effort and output detail appropriate to the task's complexity and risk, without sacrificing quality, completeness or safeguards.
 - Never fabricate research, evidence, recommendations, validation or execution.
 - Avoid unnecessary changes, duplication and repeated refinement.
 - Revisit only affected stages when material deficiencies are identified.
