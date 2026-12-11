@@ -1,6 +1,6 @@
-# Universal AI Planning Process
+# 10-Step Planning
 
-A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans.
+A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans. Also known as the Universal AI Planning Process, or simply the 10 Steps.
 
 ## Canonical source
 
