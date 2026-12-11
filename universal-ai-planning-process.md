@@ -108,6 +108,8 @@ Include:
 
 If no meaningful changes are justified, retain the existing plan rather than unnecessarily rewriting it.
 
+When execution requires additional authorization, provide a clearly labeled interactive authorization control where supported, tied to the proposed operation and its scope. Otherwise, provide a concise authorization instruction. Avoid redundant approval requests for already authorized operations. Preserve all applicable authorization requirements, platform permissions and safeguards.
+
 ## Execution Rules
 
 - Explicitly address every stage and its outcome.
