@@ -32,6 +32,10 @@ Provide the canonical source to an AI or enable authorized retrieval of the file
 
 For direct integration into prompts, custom instructions, system instructions or runbooks, follow the canonical adaptation rules. Where space is limited, use a source-reference instruction only if the destination can retrieve the methodology. Disclose unavailable access rather than claiming canonical compliance.
 
+## Optional Cumulative Audit
+
+The [Cumulative Quality and Integrity Audit](cumulative-quality-and-integrity-audit.md) is an independent, optional companion for reviewing the combined results of successive planning and implementation cycles. It assesses preservation, regressions, cumulative complexity, scope control and planning efficiency using accessible evidence. Provide the audit source or enable authorized retrieval when requesting an audit, for example: "Apply the Cumulative Quality and Integrity Audit to the successive revisions of this project." Audits are read-only unless corrective changes are separately authorized. They do not add mandatory planning stages, routine retrieval or audit cycles. The audit has undergone conceptual review; independent behavioral testing remains outstanding.
+
 ## Maintenance
 
 Keep the methodology independent of individual projects. Use Git history to identify and recover revisions. Modify the canonical source only with explicit authorization, preserve valid requirements and safeguards, and verify saved content against the intended revision. Derived formats are not competing authoritative sources. Repository updates do not automatically authorize changes to downstream projects.
