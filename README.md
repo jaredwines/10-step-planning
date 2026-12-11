@@ -18,6 +18,8 @@ The [ChatGPT Custom Instructions](chatgpt-custom-instructions.txt) file provides
 
 The methodology also supports natural-language requests to create, edit, combine, simplify and validate plans.
 
+When planning or plan refinement is clearly implied but not yet requested, ChatGPT may offer a context-specific planning button where supported, or a concise text alternative. Explicit planning requests are handled directly. Planning buttons initiate planning only; they do not authorize implementation.
+
 Project-specific instructions take precedence where applicable. The Custom Instructions file is a derived integration, not a competing canonical source. Repository changes do not automatically modify installed ChatGPT settings.
 
 ## Usage
