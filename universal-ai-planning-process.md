@@ -87,7 +87,7 @@ Correct material deficiencies and reassess affected portions.
 
 For subsequent revisions, verify the complete plan for unintended regressions against the previous accessible valid version, accounting for authorized changes. Ensure that valid requirements, meaningful improvements and safeguards survive cumulative cleanup.
 
-Review all titles, headings, labels, numbering and terminology for accuracy, clarity, uniformity and consistency with the final content. Preserve meaningful naming conventions, links and references.
+Review all titles, filenames, headings, labels, numbering and terminology for accuracy, clarity, uniformity and consistency with the final content. Preserve meaningful naming conventions, links and references.
 
 Disclose unresolved blockers and distinguish conceptual plan validation from completed implementation testing.
 
