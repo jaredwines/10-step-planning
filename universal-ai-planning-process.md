@@ -93,7 +93,7 @@ Disclose unresolved blockers and distinguish conceptual plan validation from com
 
 ## 10. Finalize
 
-Present the complete, self-contained refined implementation plan using the validated structure and terminology.
+Present the complete, self-contained refined implementation plan in the simplest sufficient format for the objective, using the validated structure and terminology.
 
 Include:
 
