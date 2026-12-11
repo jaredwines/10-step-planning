@@ -112,7 +112,7 @@ When execution requires additional authorization, provide a clearly labeled inte
 
 ## Execution Rules
 
-- Explicitly address every stage and its outcome.
+- Explicitly address every stage and its outcome; group related stages where useful and avoid repeating information.
 - Use the minimum sufficient planning depth, processing effort and output detail appropriate to the task's complexity and risk, without sacrificing quality, completeness or safeguards.
 - Never fabricate research, evidence, recommendations, validation or execution.
 - Avoid unnecessary changes, duplication and repeated refinement.
