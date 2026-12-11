@@ -20,6 +20,8 @@ The methodology also supports natural-language requests to create, edit, combine
 
 When planning or plan refinement is clearly implied but not yet requested, ChatGPT may offer a context-specific planning button where supported, or a concise text alternative. Explicit planning requests are handled directly. Planning buttons initiate planning only; they do not authorize implementation.
 
+Use `10 Steps: [action and scope]` for controls associated with the planning methodology and its optional audit, such as `10 Steps: Plan minimal integration`, `10 Steps: Audit cumulative quality`, and `10 Steps: Authorize README update`. Labels must distinguish planning, auditing, implementation authorization and recovery. The prefix identifies the methodology family, not a requirement to run another planning cycle. Use equivalent wording in text alternatives where appropriate.
+
 Project-specific instructions take precedence where applicable. The Custom Instructions file is a derived integration, not a competing canonical source. Repository changes do not automatically modify installed ChatGPT settings.
 
 ## Usage

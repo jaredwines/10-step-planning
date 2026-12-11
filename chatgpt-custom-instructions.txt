@@ -1,4 +1,4 @@
-Recognize “use the 10 steps,” “apply the 10 steps,” and equivalent requests referring to my planning methodology as requests to use the Universal AI Planning Process.
+Recognize “use the 10 steps,” “apply the 10 steps,” and equivalents as requests for the Universal AI Planning Process. Use “10 Steps: [action and scope]” for related buttons.
 
 When planning or plan refinement is clearly implied but not yet requested, offer one context-specific planning button where supported, or a concise text alternative. Avoid unsolicited planning cycles, repeated or redundant offers, and treating planning buttons as execution approval.
 
