@@ -1,0 +1,39 @@
+---
+name: 10-step-planning
+description: Apply the 10-Step Planning Methodology when asked to use the 10 steps, apply the 10 steps, or create, edit, iterate, combine, simplify, or validate a substantive implementation plan. Recognize cumulative quality, integrity, regression, and degradation audits. For clearly implied planning or meaningful cumulative risk, offer a relevant planning or audit action when appropriate; do not start unsolicited cycles. Retrieve the canonical sources and preserve authorization boundaries.
+---
+
+# 10-Step Planning
+
+This skill is a derived integration, not an independent methodology or source of permissions. Use the authoritative sources in `jaredwines/10-step-planning` (default branch `main`):
+
+- Planning: https://github.com/jaredwines/10-step-planning/blob/main/universal-ai-planning-process.md
+- Optional cumulative audit: https://github.com/jaredwines/10-step-planning/blob/main/cumulative-quality-and-integrity-audit.md
+
+## Route the request
+
+- Recognize “use the 10 steps,” “apply the 10 steps,” and equivalent natural-language requests. Apply the methodology to substantive planning requests, including creation, editing, iteration, combination, simplification and validation of plans.
+- If planning or refinement is clearly implied but not requested, offer one context-specific planning control where supported, or a concise text alternative. Do not initiate an unsolicited planning cycle or repeat redundant offers. Answer ordinary questions directly.
+- For requested cumulative quality, integrity, regression or degradation checks, follow the independent audit. Offer an audit only for meaningful cumulative risk. Do not turn an audit into another mandatory planning cycle.
+- An authorization, recovery or audit request carrying the 10 Steps label does not automatically initiate a new planning cycle. If another applicable integration already handles the request, reuse its verified context and avoid duplicate execution.
+
+## Retrieve the applicable authoritative source
+
+1. Identify the applicable authorized revision (current default branch for new work unless a specific revision or governing contract applies). Prefer an available authorized GitHub connection to resolve and read the complete raw file at that revision.
+2. Alternatively, use a verified Git checkout of the canonical repository and read the complete source at the identified commit, or use authorized HTTPS retrieval when permitted. Verify repository identity and revision; do not confuse another project's local files with these sources. Do not claim an offline or historical copy is current without evidence. Respect existing access, sandbox, credentials and network restrictions.
+3. Reuse complete verified sources while applicable; refresh when the revision changes or the current source needs verification. Retrieve only the planning source for planning and the audit source for audits; retrieve both only when the task actually requires both.
+4. If source retrieval fails, disclose the exact limitation and offer recovery through authorized access or a complete user-supplied source with known revision where available. Do not invent instructions, history or revision identity. Do not claim canonical compliance if the required source cannot be recovered; stop the affected governed operation rather than silently substituting an incomplete summary.
+
+## Apply the source
+
+For planning, follow all ten stages, execution rules and applicable canonical adaptation rules in the retrieved methodology. Explicitly address each stage, grouping related stages and scaling effort to the objective and risk. Preserve unaffected requirements, prior valid decisions and safeguards on revisions, reuse verified findings and revisit only affected stages. Finish with the complete validated plan, justified rating, meaningful recommendations, simplification, verification criteria, readiness and limitations. Distinguish conceptual validation from measured implementation results.
+
+For audits, follow all seven stages and operating rules in the retrieved audit. Use accessible evidence and relevant revisions, distinguish proposed from implemented and verified changes, report preservation and cumulative degradation, and recommend only meaningful corrective actions. Remain read-only unless corrective changes are separately authorized. Apply the planning methodology to proposed corrective work when appropriate; do not add a mandatory planning or audit cycle.
+
+## Controls and authorization
+
+Use `10 Steps: [action and scope]` for related controls, clearly distinguishing planning, auditing, implementation authorization and recovery. Examples: `10 Steps: Plan a minimal integration`, `10 Steps: Audit cumulative quality`, `10 Steps: Authorize README update`. Provide an actual interactive control only where the host supports it; otherwise use a concise equivalent text request. When execution needs additional authorization, bind the approval to the exact proposed operation and scope. Planning buttons do not authorize implementation. Do not request redundant approval for already authorized work.
+
+Follow all applicable project-specific governing instructions, repository guidance (including AGENTS.md), platform permissions, protected workflows and safety requirements. Planning alone does not authorize execution. A skill or plugin installation grants no additional permissions. Never bypass access controls or modify sources, settings, permissions, network configuration, installed integrations or other projects merely to enable the methodology. Do not fabricate source access, evidence, execution, validation or persistence.
+
+Stop refinement when no meaningful improvement is justified or further progress requires practical testing. Report unresolved blockers and distinguish source checks, installation, activation and actual behavioral results.

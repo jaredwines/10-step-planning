@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "10-step-planning",
+  "version": "0.1.0",
+  "description": "Apply the authoritative 10-Step Planning Methodology and optional Cumulative Quality and Integrity Audit."
+}
