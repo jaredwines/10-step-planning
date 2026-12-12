@@ -82,15 +82,17 @@ Install the [Optimon skill](skills/optimon/SKILL.md) at user scope for each sepa
 | Linux (including Rotom) | `~/.agents/skills/optimon/` |
 | WSL (if used) | `~/.agents/skills/optimon/` within the Linux environment |
 
-For AI-assisted installation or updates, open a local Codex conversation on the intended machine as the intended user and submit this scoped request:
+**Default procedure: Install, Update, and Verify.** Use one combined operation for first-time installation, maintenance and routine verification. Open a local Codex conversation on the intended machine as the intended user and submit this scoped request:
 
-> Install or update the Optimon skill using the authoritative repository: https://github.com/jaredwines/optimon.
+> Install, update, and verify the Optimon skill from https://github.com/jaredwines/optimon.
 >
-> Verify the execution environment, supported user-level skill location and existing authorized GitHub access. Retrieve the latest applicable authorized revision of `skills/optimon/SKILL.md` and install its exact contents. Leave an already correct installation unchanged.
+> Follow the latest repository README installation and verification guidance.
+>
+> Verify the execution environment, supported user-level skill location and existing authorized GitHub access. Resolve the latest applicable authorized revision once. Inspect the current installation and compare it with `skills/optimon/SKILL.md` at that revision. If absent, install it; if outdated, update it; if already correct, leave it unchanged. Use the same revision and verified findings throughout the combined operation.
 >
 > Inspect applicable local skill discovery locations and active local integrations. Remove obsolete methodology skill installations and obsolete invocation references only where clearly identified, within scope and permitted. Stop and report ambiguous conflicts, unexpected local modifications or changes requiring separate authorization.
 >
-> Verify exact installed content using Git blob hashes, source revision, ownership, skill discovery where supported, and canonical methodology and optional audit accessibility.
+> Complete the applicable checks in Installation Verification as part of this operation: verify exact installed content using Git blob hashes, source revision, ownership, skill discovery where supported, canonical methodology and optional audit accessibility, and preservation of functionality and safeguards. Reuse valid checks and repeat only those affected by changes.
 >
 > Use existing authorized GitHub access and local filesystem operations only. Do not use browser control, inspect ChatGPT settings, create backups, retain duplicate skills, run unnecessary behavioral tests or initiate a planning or audit cycle.
 >
@@ -98,7 +100,9 @@ For AI-assisted installation or updates, open a local Codex conversation on the 
 >
 > I authorize this targeted user-level installation, update, cleanup and verification only. Do not modify repositories, AGENTS.md, unrelated content, services, permissions or network configuration.
 >
-> Report the installed path, source revision, Git blob hash, individual verification results, overall status, untested behavior and any limitations.
+> Report the action taken (installed, updated or unchanged), installed path, source revision, installed and authoritative Git blob hashes, individual verification results, overall status, untested behavior and any limitations.
+
+A successful combined operation does not require a separate routine verification request. If discovery is unverified because the current skill catalog predates installation, confirm discovery in a fresh catalog without repeating completed checks unnecessarily. Use standalone read-only verification below when changes are not authorized or independent troubleshooting is needed.
 
 Alternatively, manually copy the `skills/optimon/` directory from an identified authorized repository revision into the supported user-level skill directory, following the same preflight, preservation and verification requirements. Do not overwrite existing content blindly. When refreshing an existing skill, verify the updated installation and ensure no duplicate active skills remain.
 
@@ -108,7 +112,7 @@ No global or repository-specific `AGENTS.md` changes are required by this design
 
 Verify ChatGPT and Codex independently. ChatGPT account-level Custom Instructions are checked by the user in ChatGPT, not by Codex. Routine Codex verification uses authorized GitHub access and local filesystem checks only; browser control is unnecessary and must not be used for this operation.
 
-For standalone Codex verification, submit this read-only request on the intended machine:
+The following checks apply to the combined procedure above. For independent troubleshooting or verification without authorization to change files, submit this standalone read-only request on the intended machine instead:
 
 > Perform read-only verification of the installed Optimon skill against the latest applicable authorized revision from https://github.com/jaredwines/optimon.
 >
@@ -175,7 +179,7 @@ The Custom Instructions and skill are prepared integration sources, not proof of
 <!--
 AI ONBOARDING — AI ASSISTANTS ONLY
 
-For applicable onboarding, initialization or installation verification, identify the target repository, branch, requested task and applicable revision. Retrieve the complete raw universal-ai-planning-process.md through authorized access for methodology use; retrieve cumulative-quality-and-integrity-audit.md only when an audit is requested or applicable, and chatgpt-custom-instructions.txt when integrating or verifying ChatGPT settings. Retrieve skills/optimon/SKILL.md when verifying or maintaining the Codex integration. Consult Canonical Source, Installation, Usage and Optional Cumulative Audit above. Reuse verified context and report readiness, source revision, unavailable required sources and limitations when explicitly onboarding. For Codex installation, updates and verification, use only authorized GitHub access and local filesystem operations as described in Installation; never use browser control or inspect ChatGPT settings as part of those operations. Keep routine source and discovery checks separate from optional behavioral testing. A repository file does not prove settings activation or behavioral compliance.
+For applicable onboarding, initialization or installation verification, identify the target repository, branch, requested task and applicable revision. Retrieve the complete raw universal-ai-planning-process.md through authorized access for methodology use; retrieve cumulative-quality-and-integrity-audit.md only when an audit is requested or applicable, and chatgpt-custom-instructions.txt when integrating or verifying ChatGPT settings. Retrieve skills/optimon/SKILL.md when verifying or maintaining the Codex integration. Consult Canonical Source, Installation, Usage and Optional Cumulative Audit above. Reuse verified context and report readiness, source revision, unavailable required sources and limitations when explicitly onboarding. For Codex installation, updates and routine verification, prefer the combined Install, Update, and Verify procedure in Installation when authorized; retain standalone read-only verification when changes are not authorized. Use only authorized GitHub access and local filesystem operations; never use browser control or inspect ChatGPT settings as part of those operations. Keep routine source and discovery checks separate from optional behavioral testing. A repository file does not prove settings activation or behavioral compliance.
 
 Respect project-specific governing instructions and platform permissions. This README is navigational documentation, not a competing authority. Do not claim canonical compliance without retrieving the applicable source, invent missing evidence, initiate unrelated operations or infer write authorization from this guidance.
 -->
