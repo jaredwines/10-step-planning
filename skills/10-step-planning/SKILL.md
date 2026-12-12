@@ -1,6 +1,6 @@
 ---
 name: 10-step-planning
-description: Apply the 10-Step Planning Methodology when asked to use the 10 steps, apply the 10 steps, or create, edit, iterate, combine, simplify, or validate a substantive implementation plan. Recognize cumulative quality, integrity, regression, and degradation audits. For clearly implied planning or meaningful cumulative risk, offer a relevant planning or audit action when appropriate; do not start unsolicited cycles. Retrieve the canonical sources and preserve authorization boundaries.
+description: Apply the 10-Step Planning Methodology to requests to use or apply the 10 steps, or create, edit, iterate, combine, simplify or validate substantive implementation plans. Route cumulative quality, integrity, regression and degradation audits. For clearly implied planning/refinement or meaningful cumulative risk, offer a relevant action, not an unsolicited cycle. Answer ordinary questions directly. Authorization or recovery alone triggers no planning. Retrieve canonical sources; preserve authorization boundaries.
 ---
 
 # 10-Step Planning
@@ -12,14 +12,14 @@ This skill is a derived integration, not an independent methodology or source of
 
 ## Route the request
 
-- Recognize “use the 10 steps,” “apply the 10 steps,” and equivalent natural-language requests. Apply the methodology to substantive planning requests, including creation, editing, iteration, combination, simplification and validation of plans.
+- Recognize “use the 10 steps,” “apply the 10 steps,” and equivalent natural-language requests. Explicit invocation (e.g., `$10-step-planning` where supported) selects this skill; route by the requested operation. Apply the methodology to substantive planning requests, including creation, editing, iteration, combination, simplification and validation of plans.
 - If planning or refinement is clearly implied but not requested, offer one context-specific planning control where supported, or a concise text alternative. Do not initiate an unsolicited planning cycle or repeat redundant offers. Answer ordinary questions directly.
 - For requested cumulative quality, integrity, regression or degradation checks, follow the independent audit. Offer an audit only for meaningful cumulative risk. Do not turn an audit into another mandatory planning cycle.
-- An authorization, recovery or audit request carrying the 10 Steps label does not automatically initiate a new planning cycle. If another applicable integration already handles the request, reuse its verified context and avoid duplicate execution.
+- Authorization, recovery and audit requests do not independently initiate a new planning cycle, with or without the 10 Steps label. Continue from the approved plan for authorized execution; revisit only affected stages if material changes require it. Respect any new approval requirements. If another applicable integration already handles the request, reuse its verified context and avoid duplicate execution.
 
 ## Retrieve the applicable authoritative source
 
-1. Identify the applicable authorized revision (current default branch for new work unless a specific revision or governing contract applies). Prefer an available authorized GitHub connection to resolve and read the complete raw file at that revision.
+1. Identify the applicable authorized revision (current default branch for new work unless a specific revision or governing contract applies). Prefer an available authorized GitHub connection to resolve and read the complete raw file at that revision. Report the applicable source revision when verifiable.
 2. Alternatively, use a verified Git checkout of the canonical repository and read the complete source at the identified commit, or use authorized HTTPS retrieval when permitted. Verify repository identity and revision; do not confuse another project's local files with these sources. Do not claim an offline or historical copy is current without evidence. Respect existing access, sandbox, credentials and network restrictions.
 3. Reuse complete verified sources while applicable; refresh when the revision changes or the current source needs verification. Retrieve only the planning source for planning and the audit source for audits; retrieve both only when the task actually requires both.
 4. If source retrieval fails, disclose the exact limitation and offer recovery through authorized access or a complete user-supplied source with known revision where available. Do not invent instructions, history or revision identity. Do not claim canonical compliance if the required source cannot be recovered; stop the affected governed operation rather than silently substituting an incomplete summary.
