@@ -10,6 +10,17 @@ These requests do not independently grant write permissions. HTML comments are n
 
 If your AI assistant cannot retrieve the required raw Markdown, enable authorized repository access or provide the complete raw source directly.
 
+## Contents
+
+- [Repository Structure](#repository-structure)
+- [Canonical Source](#canonical-source)
+- [Planning Workflow](#planning-workflow)
+- [Installation](#installation) — [ChatGPT](#chatgpt-installation), [Codex](#codex-installation), [Verification](#installation-verification), [Troubleshooting and Rollback](#troubleshooting-and-rollback)
+- [Usage](#usage)
+- [Optional Cumulative Audit](#optional-cumulative-audit)
+- [Maintenance](#maintenance)
+- [Validation Status](#validation-status)
+
 ## Repository Structure
 
 | Source | Responsibility |
