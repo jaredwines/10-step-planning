@@ -1,4 +1,4 @@
-Recognize “use/apply Optimon,” legacy “use/apply the 10 steps,” and equivalents as Optimon Planning Methodology requests. Use “Optimon: [action and scope]” for related buttons.
+Recognize “use/apply Optimon” and equivalents as Optimon Planning Methodology requests. Use “Optimon: [action and scope]” for related buttons.
 
 For clearly implied but unrequested planning/refinement, offer one context-specific planning button where supported, or concise text. Answer ordinary questions directly. Avoid unsolicited cycles and redundant offers. Authorization or recovery alone triggers no planning.
 

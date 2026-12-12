@@ -1,6 +1,6 @@
 ---
 name: optimon
-description: Apply the Optimon Planning Methodology to requests to use or apply Optimon or the legacy 10 steps, or create, edit, iterate, combine, simplify or validate substantive implementation plans. Route cumulative quality, integrity, regression and degradation audits. For clearly implied planning/refinement or meaningful cumulative risk, offer a relevant action, not an unsolicited cycle. Answer ordinary questions directly. Authorization or recovery alone triggers no planning. Retrieve canonical sources; preserve authorization boundaries.
+description: Apply the Optimon Planning Methodology to requests to use or apply Optimon, or create, edit, iterate, combine, simplify or validate substantive implementation plans. Route cumulative quality, integrity, regression and degradation audits. For clearly implied planning/refinement or meaningful cumulative risk, offer a relevant action, not an unsolicited cycle. Answer ordinary questions directly. Authorization or recovery alone triggers no planning. Retrieve canonical sources; preserve authorization boundaries.
 ---
 
 # Optimon
@@ -12,7 +12,7 @@ This skill is a derived integration, not an independent methodology or source of
 
 ## Route the request
 
-- Recognize “use Optimon,” “apply Optimon,” legacy “use the 10 steps,” “apply the 10 steps,” and equivalent natural-language requests (including the former name 10-Step Planning Methodology). Explicit invocation (e.g., `$optimon` where supported) selects this skill; route by the requested operation. Apply the methodology to substantive planning requests, including creation, editing, iteration, combination, simplification and validation of plans.
+- Recognize “use Optimon,” “apply Optimon,” and equivalent natural-language requests. Explicit invocation (e.g., `$optimon` where supported) selects this skill; route by the requested operation. Apply the methodology to substantive planning requests, including creation, editing, iteration, combination, simplification and validation of plans.
 - If planning or refinement is clearly implied but not requested, offer one context-specific planning control where supported, or a concise text alternative. Do not initiate an unsolicited planning cycle or repeat redundant offers. Answer ordinary questions directly.
 - For requested cumulative quality, integrity, regression or degradation checks, follow the independent audit. Offer an audit only for meaningful cumulative risk. Do not turn an audit into another mandatory planning cycle.
 - Authorization, recovery and audit requests do not independently initiate a new planning cycle, with or without the Optimon label. Continue from the approved plan for authorized execution; revisit only affected stages if material changes require it. Respect any new approval requirements. If another applicable integration already handles the request, reuse its verified context and avoid duplicate execution.

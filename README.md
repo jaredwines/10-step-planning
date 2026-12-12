@@ -1,6 +1,6 @@
 # Optimon
 
-A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans. Formerly the 10-Step Planning Methodology (the 10 Steps), also known as the Universal AI Planning Process.
+A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans.
 
 **AI onboarding and maintenance:** Provide this repository's URL to your AI assistant and request an applicable operation, such as "Use Optimon to make a plan," "Apply the Cumulative Quality and Integrity Audit," or "Review this repository’s README guidance."
 
@@ -96,7 +96,7 @@ For AI-assisted installation, open a local Codex conversation on the intended ma
 >
 > Report actual results, untested behavior, limitations and rollback instructions.
 
-Alternatively, manually copy the `skills/optimon/` directory from an identified authorized repository revision into the supported user-level skill directory, following the same preflight, preservation and verification requirements. Do not overwrite existing content blindly. For a migration from `10-step-planning`, preserve a rollback copy outside skill discovery, verify the new `optimon` installation, and retire the old installation from discovery without leaving duplicate active skills.
+Alternatively, manually copy the `skills/optimon/` directory from an identified authorized repository revision into the supported user-level skill directory, following the same preflight, preservation and verification requirements. Do not overwrite existing content blindly. When refreshing an existing skill, verify the updated installation and ensure no duplicate active skills remain.
 
 No global or repository-specific `AGENTS.md` changes are required by this design. If discovery or proactive suggestions prove unreliable, evaluate a minimal persistent trigger only after testing and separate authorization. Codex Cloud is a separate execution environment; verify skill support, eligibility, installation mechanism and source access before relying on it.
 
@@ -105,7 +105,6 @@ No global or repository-specific `AGENTS.md` changes are required by this design
 Open a fresh conversation in each intended environment. Try:
 
 - “Use Optimon to make a plan for a sample application. Do not execute it.”
-- “Use the 10 steps to make a plan for a sample application. Do not execute it.” (legacy invocation)
 - “Apply the Cumulative Quality and Integrity Audit to two supplied hypothetical revisions.”
 - “Explain the difference between a Java class and an interface.”
 
@@ -128,8 +127,6 @@ To roll back, restore the exact prior Custom Instructions or prior skill version
 Repository preparation, installation, activation, source access and behavioral verification are distinct. Repository updates do not automatically change installed skills, Custom Instructions or downstream projects. Refresh installed integrations when their source files change and the refresh is authorized; retrieve the applicable canonical methodology or audit revision during use. No installation or activation is implied by these files.
 
 ## Usage
-
-Optimon is the primary name. Legacy natural-language invocations such as “use the 10 steps,” “apply the 10 steps,” and “10-Step Planning Methodology” remain supported. Update explicit `$10-step-planning` references to `$optimon`; the old skill identifier is not an active duplicate skill.
 
 Provide the canonical source to an AI or enable authorized retrieval of the file from this repository. Identify the applicable Git revision, where verifiable, and specify the planning objective and constraints. For example:
 
