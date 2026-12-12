@@ -2,9 +2,40 @@
 
 A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans. Also known as the Universal AI Planning Process, or simply the 10 Steps.
 
+**AI onboarding and maintenance:** Provide this repository's URL to your AI assistant and request an applicable operation, such as "Initialize this project using its README" or "Maintain this project using its README guidance." AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, retrieve the relevant canonical sources, respect governing instructions and permissions, and disclose unavailable required sources. These requests do not independently grant write permissions. HTML comments are not private storage.
+
+## Repository Structure
+
+| Source | Responsibility |
+| --- | --- |
+| [universal-ai-planning-process.md](universal-ai-planning-process.md) | Authoritative 10-Step Planning Methodology |
+| [cumulative-quality-and-integrity-audit.md](cumulative-quality-and-integrity-audit.md) | Independent optional cumulative audit methodology |
+| [chatgpt-custom-instructions.txt](chatgpt-custom-instructions.txt) | Derived ChatGPT integration; not a competing governing source |
+| README.md | Human-facing usage and AI navigation |
+| .gitignore | Common local system and editor artifacts |
+
 ## Canonical source
 
 [10-Step Planning Methodology](universal-ai-planning-process.md) is the single authoritative methodology. It contains the objective, ten planning stages, execution rules and canonical adaptation rules. This README is navigational documentation, not a separate governing source.
+
+## Planning Workflow
+
+The canonical methodology covers ten stages: understand, research, plan, review, rate, recommend, integrate, simplify, validate and finalize. Group related stages where useful, scale effort to risk, reuse verified findings and revisit only affected stages when material deficiencies arise. The optional cumulative audit is not an additional mandatory stage. A finalized plan does not itself authorize implementation.
+
+```mermaid
+flowchart TD
+    accTitle: Ten-stage planning workflow
+    accDescr: Ten stages in order from understanding through finalization. Refine only affected stages when necessary. Implementation is separate and subject to authorization; the cumulative audit is optional.
+    A[1. Understand] --> B[2. Research]
+    B --> C[3. Plan]
+    C --> D[4. Review]
+    D --> E[5. Rate]
+    E --> F[6. Recommend]
+    F --> G[7. Integrate]
+    G --> H[8. Simplify]
+    H --> I[9. Validate]
+    I --> J[10. Finalize]
+```
 
 ## ChatGPT Installation
 
@@ -45,3 +76,19 @@ Keep the methodology independent of individual projects. Use Git history to iden
 ## Validation status
 
 The methodology and audit have undergone conceptual review and an unblinded, same-conversation exercise covering ten successive planning cycles and ten cumulative audit scenarios. The reported findings matched the seeded expectations, but the same assistant generated and evaluated the scenarios; independent detection accuracy and operational reliability were not established. Independent AI compliance across models and conversations remains unverified. Repository access and remote read-back must be confirmed in the actual destination before storage is reported complete.
+
+<!--
+AI ONBOARDING — AI ASSISTANTS ONLY
+
+For applicable onboarding, initialization or installation verification, identify the target repository, branch, requested task and applicable revision. Retrieve the complete raw universal-ai-planning-process.md through authorized access for methodology use; retrieve cumulative-quality-and-integrity-audit.md only when an audit is requested or applicable, and chatgpt-custom-instructions.txt when integrating or verifying ChatGPT settings. Consult Canonical source, ChatGPT Installation, Usage and Optional Cumulative Audit above. Reuse verified context and report readiness, source revision, unavailable required sources and limitations when explicitly onboarding. A repository file does not prove settings activation or behavioral compliance.
+
+Respect project-specific governing instructions and platform permissions. This README is navigational documentation, not a competing authority. Do not claim canonical compliance without retrieving the applicable source, invent missing evidence, initiate unrelated operations or infer write authorization from this guidance.
+-->
+
+<!--
+AI MAINTENANCE — AI ASSISTANTS ONLY
+
+For applicable maintenance, establish the target, current revision, scope and authorization. Retrieve the affected authoritative sources, existing raw README and relevant history. Follow the canonical methodology and its adaptation rules where applicable, scaling effort to risk. Preserve valid requirements, execution safeguards, unique content, historical evidence, meaningful headings, links and recoverable history. Keep derived integrations aligned with the canonical source; do not modify it without explicit authorization. The optional cumulative audit remains read-only unless corrective work is separately authorized; do not initiate another mandatory planning or audit cycle solely because this guidance is read.
+
+For authorized README changes, retain the existing state when no meaningful improvement is justified; keep navigation accurate without duplicating governing instructions. Use diagrams and charts only when useful, with verified sources, accessible labels and non-misleading data and scales where applicable. Verify syntax, readability and rendering when possible; disclose unverified rendering. Confirm current revisions, use revision-aware writes, verify complete saved content and affected references, and report actual changes, blockers and untested behavior. Preserve complete unsaved work if persistence fails and reconcile conflicts before retrying. Do not introduce dependencies, change downstream settings or unrelated sources, or treat planning as authorization. HTML comments are not private storage.
+-->
