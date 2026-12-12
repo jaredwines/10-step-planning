@@ -63,7 +63,7 @@ Choose the integration for your client. ChatGPT uses account-level Custom Instru
 
 Install once per ChatGPT account. Custom Instructions apply across supported web, macOS, Windows, iOS and Android clients signed into that account.
 
-1. Ensure ChatGPT has authorized GitHub access to this private repository.
+1. Ensure ChatGPT has authorized GitHub access to this public repository.
 2. Copy the complete contents of [chatgpt-custom-instructions.txt](chatgpt-custom-instructions.txt).
 3. Open Settings → Personalization → Custom Instructions and select the ChatGPT instructions if separate instruction fields are shown.
 4. Merge with existing instructions, preserving other preferences and respecting applicable character limits, then save.
