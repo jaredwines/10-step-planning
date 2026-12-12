@@ -2,7 +2,13 @@
 
 A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans. Also known as the Universal AI Planning Process, or simply the 10 Steps.
 
-**AI onboarding and maintenance:** Provide this repository's URL to your AI assistant and request an applicable operation, such as "Initialize this project using its README" or "Maintain this project using its README guidance." AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, retrieve the relevant canonical sources, respect governing instructions and permissions, and disclose unavailable required sources. These requests do not independently grant write permissions. HTML comments are not private storage.
+**AI onboarding and maintenance:** Provide this repository's URL to your AI assistant and request an applicable operation, such as "Use the 10 steps to make a plan," "Apply the Cumulative Quality and Integrity Audit," or "Review this repository’s README guidance."
+
+AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, retrieve the relevant canonical sources, respect governing instructions and permissions, and disclose unavailable required sources.
+
+These requests do not independently grant write permissions. HTML comments are not private storage.
+
+If your AI assistant cannot retrieve the required raw Markdown, enable authorized repository access or provide the complete raw source directly.
 
 ## Repository Structure
 
@@ -14,7 +20,7 @@ A reusable, platform-independent methodology for creating, editing, iterating, c
 | README.md | Human-facing usage and AI navigation |
 | .gitignore | Common local system and editor artifacts |
 
-## Canonical source
+## Canonical Source
 
 [10-Step Planning Methodology](universal-ai-planning-process.md) is the single authoritative methodology. It contains the objective, ten planning stages, execution rules and canonical adaptation rules. This README is navigational documentation, not a separate governing source.
 
@@ -67,13 +73,17 @@ For direct integration into prompts, custom instructions, system instructions or
 
 ## Optional Cumulative Audit
 
-The [Cumulative Quality and Integrity Audit](cumulative-quality-and-integrity-audit.md) is an independent, optional companion for reviewing the combined results of successive planning and implementation cycles. It assesses preservation, regressions, cumulative complexity, scope control and planning efficiency using accessible evidence. Provide the audit source or enable authorized retrieval when requesting an audit, for example: "Apply the Cumulative Quality and Integrity Audit to the successive revisions of this project." Audits are read-only unless corrective changes are separately authorized. They do not add mandatory planning stages, routine retrieval or audit cycles. The audit has undergone conceptual review; independent behavioral testing remains outstanding. ChatGPT recognizes natural-language requests for cumulative quality or degradation checks and offers an audit when meaningful cumulative risk arises, using an interactive control where supported or a concise text alternative.
+The [Cumulative Quality and Integrity Audit](cumulative-quality-and-integrity-audit.md) is an independent, optional companion for reviewing the combined results of successive planning and implementation cycles. It assesses preservation, regressions, cumulative complexity, scope control and planning efficiency using accessible evidence.
+
+Provide the audit source or enable authorized retrieval when requesting an audit, for example: "Apply the Cumulative Quality and Integrity Audit to the successive revisions of this project." Audits are read-only unless corrective changes are separately authorized. They do not add mandatory planning stages, routine retrieval or audit cycles.
+
+The audit has undergone conceptual review; independent behavioral testing remains outstanding. ChatGPT recognizes natural-language requests for cumulative quality or degradation checks and offers an audit when meaningful cumulative risk arises, using an interactive control where supported or a concise text alternative.
 
 ## Maintenance
 
 Keep the methodology independent of individual projects. Use Git history to identify and recover revisions. Modify the canonical source only with explicit authorization, preserve valid requirements and safeguards, and verify saved content against the intended revision. Derived formats are not competing authoritative sources. Repository updates do not automatically authorize changes to downstream projects.
 
-## Validation status
+## Validation Status
 
 The methodology and audit have undergone conceptual review and an unblinded, same-conversation exercise covering ten successive planning cycles and ten cumulative audit scenarios. The reported findings matched the seeded expectations, but the same assistant generated and evaluated the scenarios; independent detection accuracy and operational reliability were not established. Independent AI compliance across models and conversations remains unverified. Repository access and remote read-back must be confirmed in the actual destination before storage is reported complete.
 
@@ -91,4 +101,6 @@ AI MAINTENANCE — AI ASSISTANTS ONLY
 For applicable maintenance, establish the target, current revision, scope and authorization. Retrieve the affected authoritative sources, existing raw README and relevant history. Follow the canonical methodology and its adaptation rules where applicable, scaling effort to risk. Preserve valid requirements, execution safeguards, unique content, historical evidence, meaningful headings, links and recoverable history. Keep derived integrations aligned with the canonical source; do not modify it without explicit authorization. The optional cumulative audit remains read-only unless corrective work is separately authorized; do not initiate another mandatory planning or audit cycle solely because this guidance is read.
 
 For authorized README changes, retain the existing state when no meaningful improvement is justified; keep navigation accurate without duplicating governing instructions. Use diagrams and charts only when useful, with verified sources, accessible labels and non-misleading data and scales where applicable. Verify syntax, readability and rendering when possible; disclose unverified rendering. Confirm current revisions, use revision-aware writes, verify complete saved content and affected references, and report actual changes, blockers and untested behavior. Preserve complete unsaved work if persistence fails and reconcile conflicts before retrying. Do not introduce dependencies, change downstream settings or unrelated sources, or treat planning as authorization. HTML comments are not private storage.
+
+For presentation-affecting README changes, verify the affected rendered sections at representative narrow and desktop widths and in light and dark themes where supported. Check visual hierarchy, spacing, wrapping, table and code-block overflow, navigation, legibility and applicable accessibility requirements, including diagram and chart readability, label wrapping and alignment where relevant. Distinguish source-based checks from actual rendered verification; disclose any unavailable or unverified previews.
 -->
