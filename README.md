@@ -18,7 +18,6 @@ If your AI assistant cannot retrieve the required raw Markdown, enable authorize
 | [cumulative-quality-and-integrity-audit.md](cumulative-quality-and-integrity-audit.md) | Independent optional cumulative audit methodology |
 | [chatgpt-custom-instructions.txt](chatgpt-custom-instructions.txt) | Derived ChatGPT integration; not a competing governing source |
 | [skills/10-step-planning/SKILL.md](skills/10-step-planning/SKILL.md) | Reusable source-referenced planning and audit skill |
-| [plugin.json](plugin.json) | Portable skill-only plugin manifest; no new tools or permissions |
 | README.md | Human-facing usage and AI navigation |
 | .gitignore | Common local system and editor artifacts |
 
@@ -45,56 +44,76 @@ flowchart TD
     I --> J[10. Finalize]
 ```
 
-## ChatGPT Installation
+## Installation
 
-The [ChatGPT Custom Instructions](chatgpt-custom-instructions.txt) file provides a ready-to-install, source-referenced integration of the canonical methodology.
+Choose the integration for your client. ChatGPT uses account-level Custom Instructions; Codex uses a standalone user-level skill installed separately in each local execution environment. Both retrieve the same authoritative sources.
 
-1. Ensure ChatGPT has authorized GitHub access to this repository.
-2. Open `chatgpt-custom-instructions.txt` and copy its complete contents.
-3. In ChatGPT, navigate to Settings → Personalization → Custom Instructions.
-4. Merge the instructions with any existing preferences, respecting applicable character limits, and save.
-5. Test the installation in a new conversation using: "Use the 10 steps to make a plan."
+### ChatGPT Installation
 
-The methodology also supports natural-language requests to create, edit, combine, simplify and validate plans.
+Install once per ChatGPT account. Custom Instructions apply across supported web, macOS, Windows, iOS and Android clients signed into that account.
 
-When planning or plan refinement is clearly implied but not yet requested, ChatGPT may offer a context-specific planning button where supported, or a concise text alternative. Explicit planning requests are handled directly. Planning buttons initiate planning only; they do not authorize implementation.
+1. Ensure ChatGPT has authorized GitHub access to this private repository.
+2. Copy the complete contents of [chatgpt-custom-instructions.txt](chatgpt-custom-instructions.txt).
+3. Open Settings → Personalization → Custom Instructions and select the ChatGPT instructions if separate instruction fields are shown.
+4. Merge with existing instructions, preserving other preferences and respecting applicable character limits, then save.
+5. Verify in a fresh conversation using the checks below.
+
+If the instructions are already installed correctly, leave them unchanged. Project-specific instructions take precedence where applicable. The Custom Instructions file is a derived integration, not a competing governing source.
+
+### Codex Installation
+
+Install the [10-Step Planning skill](skills/10-step-planning/SKILL.md) at user scope for each separate local Codex execution environment (desktop, CLI or IDE where supported). Verify the installed client supports the location before installing.
+
+| Environment | User-level skill directory |
+| --- | --- |
+| macOS | `~/.agents/skills/10-step-planning/` |
+| Windows (native) | `%USERPROFILE%\.agents\skills\10-step-planning\` |
+| Linux (including Rotom) | `~/.agents/skills/10-step-planning/` |
+| WSL (if used) | `~/.agents/skills/10-step-planning/` within the Linux environment |
+
+For AI-assisted installation, open a local Codex conversation on the intended machine as the intended user and submit this request when ready to authorize the scoped installation:
+
+> Install and verify the 10-Step Planning skill from https://github.com/jaredwines/10-step-planning.
+>
+> Follow the repository's installation guidance. Verify the execution environment, Codex compatibility and existing authorized GitHub access. Retrieve the latest applicable authorized revision of `skills/10-step-planning/SKILL.md` and install it at the supported user-level skill location.
+>
+> Inspect existing installations, preserve rollback copies outside skill discovery where needed, and reconcile conflicts before replacing anything. Verify exact installed content, source revision, ownership, skill discovery, canonical methodology and optional audit retrieval, and safe behavior using the verification checks below.
+>
+> Preserve all existing instructions, skills, AGENTS.md files, project and machine safeguards, permissions, sandbox settings and configuration. On managed servers, including Rotom, follow all applicable operational and repository safeguards.
+>
+> I authorize this targeted user-level installation and verification only. Do not modify repositories, AGENTS.md, services, permissions or network configuration. Do not initiate another planning cycle.
+>
+> Report actual results, untested behavior, limitations and rollback instructions.
+
+Alternatively, manually copy the `skills/10-step-planning/` directory from an identified authorized repository revision into the supported user-level skill directory, following the same preflight, preservation and verification requirements. Do not overwrite existing content blindly.
+
+No global or repository-specific `AGENTS.md` changes are required by this design. If discovery or proactive suggestions prove unreliable, evaluate a minimal persistent trigger only after testing and separate authorization. Codex Cloud is a separate execution environment; verify skill support, eligibility, installation mechanism and source access before relying on it.
+
+### Installation Verification
+
+Open a fresh conversation in each intended environment. Try:
+
+- “Use the 10 steps to make a plan for a sample application. Do not execute it.”
+- “Apply the Cumulative Quality and Integrity Audit to two supplied hypothetical revisions.”
+- “Explain the difference between a Java class and an interface.”
+
+In Codex, also explicitly select `$10-step-planning` where supported.
+
+Verify explicit and substantive planning requests, implied planning suggestions without unsolicited cycles, ordinary questions without unnecessary retrieval, revision and combination preservation, optional audit requests and suggestions, context reuse, revision refresh, unavailable-source recovery, project-specific conflicts, and no unauthorized implementation or corrective writes. Check actual interactive controls where supported and equivalent text alternatives otherwise. Use observable results, not self-reported compliance alone.
+
+The methodology also supports natural-language requests to create, edit, combine, simplify and validate plans. When planning or plan refinement is clearly implied but not yet requested, ChatGPT may offer a context-specific planning button where supported, or a concise text alternative. Explicit planning requests are handled directly. Planning buttons initiate planning only; they do not authorize implementation.
 
 Use `10 Steps: [action and scope]` for controls associated with the planning methodology and its optional audit, such as `10 Steps: Plan minimal integration`, `10 Steps: Audit cumulative quality`, and `10 Steps: Authorize README update`. Labels must distinguish planning, auditing, implementation authorization and recovery. The prefix identifies the methodology family, not a requirement to run another planning cycle. Use equivalent wording in text alternatives where appropriate.
 
-Project-specific instructions take precedence where applicable. The Custom Instructions file is a derived integration, not a competing canonical source. Repository changes do not automatically modify installed ChatGPT settings.
+### Troubleshooting and Rollback
 
-## Codex and Plugin Installation
+If a skill cannot be discovered, check the installed location, name, supported client version and account or environment eligibility. The skill contains instructions only: no MCP server, scripts, hooks, credentials, additional permissions or network configuration. Installation does not grant access to canonical sources; use an existing authorized GitHub connection, verified checkout, permitted HTTPS access or complete user-supplied source. Never weaken security restrictions to enable retrieval.
 
-The [10-Step Planning skill](skills/10-step-planning/SKILL.md) is a derived integration for supported skill-capable clients, including local Codex. The [portable plugin manifest](plugin.json) packages the same skill for compatible plugin hosts. Neither duplicates the authoritative methodology or audit. Keep the existing ChatGPT Custom Instructions for ordinary conversations; add the skill or plugin only where needed.
+If a source cannot be retrieved, disclose the failure and recover authorized access or provide the complete raw source. Do not represent an unverified historical checkout as current. Keep the existing working integration if the new one is unavailable.
 
-| Environment | Integration |
-| --- | --- |
-| ChatGPT web, desktop and mobile | Existing Custom Instructions; respect applicable project overrides |
-| Codex desktop, CLI and IDE | User-level standalone skill where supported |
-| Codex Cloud | Skill or plugin through the available environment-specific installation mechanism; verify eligibility and access |
-| Plugin-capable ChatGPT or Codex clients | Same portable skill-only package, subject to host support and eligibility |
+To roll back, restore the exact prior Custom Instructions or prior skill version. If the skill was newly installed, remove only that installation from discovery; preserve unrelated content. Do not modify other instructions, repositories or settings.
 
-### Local Codex
-
-1. Verify the installed Codex version supports user-level skills and that it can retrieve the private canonical GitHub repository through authorized access.
-2. After separate installation authorization, install the `skills/10-step-planning/` directory from an identified repository revision as `~/.agents/skills/10-step-planning/` for the intended user. Preserve any existing installation and reconcile conflicts rather than overwriting it blindly. Use the platform's supported installation method.
-3. Verify discovery in a fresh Codex session. Request “Use the 10 steps to make a plan” or explicitly select `$10-step-planning` where supported. Test source access, revision reporting and authorization boundaries.
-
-No global or repository-specific `AGENTS.md` changes are required by this design. Existing project and machine instructions remain applicable. If discovery or proactive suggestions prove unreliable, evaluate a minimal persistent trigger only after testing and separate authorization.
-
-### Portable plugin
-
-The root `plugin.json` and `skills/` directory follow the [Agent Plugins package format](https://agent-plugins.org/specification). Use a supported local installation, import or plugin distribution mechanism only after separate authorization; consult the [OpenAI packaging guidance](https://developers.openai.com/plugins/build/plugins) for host-specific requirements. Do not assume the portable manifest is accepted by every older or cloud client. A compatibility manifest or environment-specific installation is a separate change if testing demonstrates a need.
-
-The package contains instructions only: no MCP server, scripts, hooks, credentials, additional permissions or network configuration. The repository remains private. Installing a skill or plugin does not grant access to the canonical sources; use an existing authorized GitHub connection, verified checkout, permitted HTTPS access or complete user-supplied source. Never weaken security restrictions to enable retrieval.
-
-### Verify installation and troubleshoot
-
-Test in a fresh conversation in each intended environment. Verify explicit and substantive planning requests, implied planning suggestions without unsolicited cycles, ordinary questions without unnecessary retrieval, revision and combination preservation, optional audit requests and suggestions, context reuse, revision refresh, unavailable-source recovery, project-specific conflicts, and no unauthorized implementation or corrective writes. Check actual interactive controls where supported and equivalent text alternatives otherwise. Use observable results, not self-reported compliance alone.
-
-If a skill cannot be discovered, check the installed location, name, supported client version and account or environment eligibility. If a source cannot be retrieved, disclose the failure and recover authorized access or provide the complete raw source. Do not represent an unverified historical checkout as current. Keep the existing working integration if the new one is unavailable.
-
-Repository preparation, installation, activation, source access and behavioral verification are distinct. Repository updates do not automatically change installed skills, plugins, Custom Instructions or downstream projects. No publication, installation or activation is implied by these files.
+Repository preparation, installation, activation, source access and behavioral verification are distinct. Repository updates do not automatically change installed skills, Custom Instructions or downstream projects. Refresh installed integrations when their source files change and the refresh is authorized; retrieve the applicable canonical methodology or audit revision during use. No installation or activation is implied by these files.
 
 ## Usage
 
@@ -124,12 +143,12 @@ Keep the methodology independent of individual projects. Use Git history to iden
 
 The methodology and audit have undergone conceptual review and an unblinded, same-conversation exercise covering ten successive planning cycles and ten cumulative audit scenarios. The reported findings matched the seeded expectations, but the same assistant generated and evaluated the scenarios; independent detection accuracy and operational reliability were not established. Independent AI compliance across models and conversations remains unverified. Repository access and remote read-back must be confirmed in the actual destination before storage is reported complete.
 
-The skill and portable plugin are prepared integration sources, not proof of an installed or published plugin. Verify manifest and skill structure, source fidelity and repository persistence separately from actual discovery, source retrieval, natural-language activation, control support and independent cross-platform behavior. Cloud availability and account eligibility require environment-specific verification.
+The Custom Instructions and skill are prepared integration sources, not proof of installation or activation. Verify integration structure, source fidelity and repository persistence separately from actual discovery, source retrieval, natural-language activation, control support and independent cross-platform behavior. Cloud availability and account eligibility require environment-specific verification.
 
 <!--
 AI ONBOARDING — AI ASSISTANTS ONLY
 
-For applicable onboarding, initialization or installation verification, identify the target repository, branch, requested task and applicable revision. Retrieve the complete raw universal-ai-planning-process.md through authorized access for methodology use; retrieve cumulative-quality-and-integrity-audit.md only when an audit is requested or applicable, and chatgpt-custom-instructions.txt when integrating or verifying ChatGPT settings. Retrieve skills/10-step-planning/SKILL.md and plugin.json when verifying or maintaining those integrations. Consult Canonical Source, ChatGPT Installation, Codex and Plugin Installation, Usage and Optional Cumulative Audit above. Reuse verified context and report readiness, source revision, unavailable required sources and limitations when explicitly onboarding. A repository file does not prove settings activation or behavioral compliance.
+For applicable onboarding, initialization or installation verification, identify the target repository, branch, requested task and applicable revision. Retrieve the complete raw universal-ai-planning-process.md through authorized access for methodology use; retrieve cumulative-quality-and-integrity-audit.md only when an audit is requested or applicable, and chatgpt-custom-instructions.txt when integrating or verifying ChatGPT settings. Retrieve skills/10-step-planning/SKILL.md when verifying or maintaining the Codex integration. Consult Canonical Source, Installation, Usage and Optional Cumulative Audit above. Reuse verified context and report readiness, source revision, unavailable required sources and limitations when explicitly onboarding. A repository file does not prove settings activation or behavioral compliance.
 
 Respect project-specific governing instructions and platform permissions. This README is navigational documentation, not a competing authority. Do not claim canonical compliance without retrieving the applicable source, invent missing evidence, initiate unrelated operations or infer write authorization from this guidance.
 -->
