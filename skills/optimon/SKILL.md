@@ -1,21 +1,21 @@
 ---
-name: 10-step-planning
-description: Apply the 10-Step Planning Methodology to requests to use or apply the 10 steps, or create, edit, iterate, combine, simplify or validate substantive implementation plans. Route cumulative quality, integrity, regression and degradation audits. For clearly implied planning/refinement or meaningful cumulative risk, offer a relevant action, not an unsolicited cycle. Answer ordinary questions directly. Authorization or recovery alone triggers no planning. Retrieve canonical sources; preserve authorization boundaries.
+name: optimon
+description: Apply the Optimon Planning Methodology to requests to use or apply Optimon or the legacy 10 steps, or create, edit, iterate, combine, simplify or validate substantive implementation plans. Route cumulative quality, integrity, regression and degradation audits. For clearly implied planning/refinement or meaningful cumulative risk, offer a relevant action, not an unsolicited cycle. Answer ordinary questions directly. Authorization or recovery alone triggers no planning. Retrieve canonical sources; preserve authorization boundaries.
 ---
 
-# 10-Step Planning
+# Optimon
 
-This skill is a derived integration, not an independent methodology or source of permissions. Use the authoritative sources in `jaredwines/10-step-planning` (default branch `main`):
+This skill is a derived integration, not an independent methodology or source of permissions. Use the authoritative sources in `jaredwines/optimon` (default branch `main`):
 
-- Planning: https://github.com/jaredwines/10-step-planning/blob/main/universal-ai-planning-process.md
-- Optional cumulative audit: https://github.com/jaredwines/10-step-planning/blob/main/cumulative-quality-and-integrity-audit.md
+- Planning: https://github.com/jaredwines/optimon/blob/main/universal-ai-planning-process.md
+- Optional cumulative audit: https://github.com/jaredwines/optimon/blob/main/cumulative-quality-and-integrity-audit.md
 
 ## Route the request
 
-- Recognize “use the 10 steps,” “apply the 10 steps,” and equivalent natural-language requests. Explicit invocation (e.g., `$10-step-planning` where supported) selects this skill; route by the requested operation. Apply the methodology to substantive planning requests, including creation, editing, iteration, combination, simplification and validation of plans.
+- Recognize “use Optimon,” “apply Optimon,” legacy “use the 10 steps,” “apply the 10 steps,” and equivalent natural-language requests (including the former name 10-Step Planning Methodology). Explicit invocation (e.g., `$optimon` where supported) selects this skill; route by the requested operation. Apply the methodology to substantive planning requests, including creation, editing, iteration, combination, simplification and validation of plans.
 - If planning or refinement is clearly implied but not requested, offer one context-specific planning control where supported, or a concise text alternative. Do not initiate an unsolicited planning cycle or repeat redundant offers. Answer ordinary questions directly.
 - For requested cumulative quality, integrity, regression or degradation checks, follow the independent audit. Offer an audit only for meaningful cumulative risk. Do not turn an audit into another mandatory planning cycle.
-- Authorization, recovery and audit requests do not independently initiate a new planning cycle, with or without the 10 Steps label. Continue from the approved plan for authorized execution; revisit only affected stages if material changes require it. Respect any new approval requirements. If another applicable integration already handles the request, reuse its verified context and avoid duplicate execution.
+- Authorization, recovery and audit requests do not independently initiate a new planning cycle, with or without the Optimon label. Continue from the approved plan for authorized execution; revisit only affected stages if material changes require it. Respect any new approval requirements. If another applicable integration already handles the request, reuse its verified context and avoid duplicate execution.
 
 ## Retrieve the applicable authoritative source
 
@@ -32,7 +32,7 @@ For audits, follow all seven stages and operating rules in the retrieved audit. 
 
 ## Controls and authorization
 
-Use `10 Steps: [action and scope]` for related controls, clearly distinguishing planning, auditing, implementation authorization and recovery. Examples: `10 Steps: Plan a minimal integration`, `10 Steps: Audit cumulative quality`, `10 Steps: Authorize README update`. Provide an actual interactive control only where the host supports it; otherwise use a concise equivalent text request. When execution needs additional authorization, bind the approval to the exact proposed operation and scope. Planning buttons do not authorize implementation. Do not request redundant approval for already authorized work.
+Use `Optimon: [action and scope]` for related controls, clearly distinguishing planning, auditing, implementation authorization and recovery. Examples: `Optimon: Plan a minimal integration`, `Optimon: Audit cumulative quality`, `Optimon: Authorize README update`. Provide an actual interactive control only where the host supports it; otherwise use a concise equivalent text request. When execution needs additional authorization, bind the approval to the exact proposed operation and scope. Planning buttons do not authorize implementation. Do not request redundant approval for already authorized work.
 
 Follow all applicable project-specific governing instructions, repository guidance (including AGENTS.md), platform permissions, protected workflows and safety requirements. Planning alone does not authorize execution. A skill or plugin installation grants no additional permissions. Never bypass access controls or modify sources, settings, permissions, network configuration, installed integrations or other projects merely to enable the methodology. Do not fabricate source access, evidence, execution, validation or persistence.
 

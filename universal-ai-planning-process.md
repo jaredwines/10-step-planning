@@ -1,4 +1,4 @@
-# 10-Step Planning Methodology
+# Optimon Planning Methodology
 
 ## Objective
 
@@ -123,7 +123,7 @@ When execution requires additional authorization, provide a clearly labeled inte
 
 ## Canonical Adaptation Rules
 
-This methodology is the authoritative, format-independent baseline for the 10-Step Planning Methodology.
+This methodology is the authoritative, format-independent baseline for the Optimon Planning Methodology.
 
 Retrieve the authoritative baseline before adapting it into prompts, custom instructions, system instructions, workflows or other AI execution formats. Identify the source revision when verifiable and disclose unavailable access.
 

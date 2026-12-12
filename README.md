@@ -1,8 +1,8 @@
-# 10-Step Planning
+# Optimon
 
-A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans. Also known as the Universal AI Planning Process, or simply the 10 Steps.
+A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans. Formerly the 10-Step Planning Methodology (the 10 Steps), also known as the Universal AI Planning Process.
 
-**AI onboarding and maintenance:** Provide this repository's URL to your AI assistant and request an applicable operation, such as "Use the 10 steps to make a plan," "Apply the Cumulative Quality and Integrity Audit," or "Review this repository’s README guidance."
+**AI onboarding and maintenance:** Provide this repository's URL to your AI assistant and request an applicable operation, such as "Use Optimon to make a plan," "Apply the Cumulative Quality and Integrity Audit," or "Review this repository’s README guidance."
 
 AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, retrieve the relevant canonical sources, respect governing instructions and permissions, and disclose unavailable required sources.
 
@@ -25,16 +25,16 @@ If your AI assistant cannot retrieve the required raw Markdown, enable authorize
 
 | Source | Responsibility |
 | --- | --- |
-| [universal-ai-planning-process.md](universal-ai-planning-process.md) | Authoritative 10-Step Planning Methodology |
+| [universal-ai-planning-process.md](universal-ai-planning-process.md) | Authoritative Optimon Planning Methodology |
 | [cumulative-quality-and-integrity-audit.md](cumulative-quality-and-integrity-audit.md) | Independent optional cumulative audit methodology |
 | [chatgpt-custom-instructions.txt](chatgpt-custom-instructions.txt) | Derived ChatGPT integration; not a competing governing source |
-| [skills/10-step-planning/SKILL.md](skills/10-step-planning/SKILL.md) | Reusable source-referenced planning and audit skill |
+| [skills/optimon/SKILL.md](skills/optimon/SKILL.md) | Reusable source-referenced planning and audit skill |
 | README.md | Human-facing usage and AI navigation |
 | .gitignore | Common local system and editor artifacts |
 
 ## Canonical Source
 
-[10-Step Planning Methodology](universal-ai-planning-process.md) is the single authoritative methodology. It contains the objective, ten planning stages, execution rules and canonical adaptation rules. This README is navigational documentation, not a separate governing source.
+[Optimon Planning Methodology](universal-ai-planning-process.md) is the single authoritative methodology. It contains the objective, ten planning stages, execution rules and canonical adaptation rules. This README is navigational documentation, not a separate governing source.
 
 ## Planning Workflow
 
@@ -73,20 +73,20 @@ If the instructions are already installed correctly, leave them unchanged. Proje
 
 ### Codex Installation
 
-Install the [10-Step Planning skill](skills/10-step-planning/SKILL.md) at user scope for each separate local Codex execution environment (desktop, CLI or IDE where supported). Verify the installed client supports the location before installing.
+Install the [Optimon skill](skills/optimon/SKILL.md) at user scope for each separate local Codex execution environment (desktop, CLI or IDE where supported). Verify the installed client supports the location before installing.
 
 | Environment | User-level skill directory |
 | --- | --- |
-| macOS | `~/.agents/skills/10-step-planning/` |
-| Windows (native) | `%USERPROFILE%\.agents\skills\10-step-planning\` |
-| Linux (including Rotom) | `~/.agents/skills/10-step-planning/` |
-| WSL (if used) | `~/.agents/skills/10-step-planning/` within the Linux environment |
+| macOS | `~/.agents/skills/optimon/` |
+| Windows (native) | `%USERPROFILE%\.agents\skills\optimon\` |
+| Linux (including Rotom) | `~/.agents/skills/optimon/` |
+| WSL (if used) | `~/.agents/skills/optimon/` within the Linux environment |
 
 For AI-assisted installation, open a local Codex conversation on the intended machine as the intended user and submit this request when ready to authorize the scoped installation:
 
-> Install and verify the 10-Step Planning skill from https://github.com/jaredwines/10-step-planning.
+> Install and verify the Optimon skill from https://github.com/jaredwines/optimon.
 >
-> Follow the repository's installation guidance. Verify the execution environment, Codex compatibility and existing authorized GitHub access. Retrieve the latest applicable authorized revision of `skills/10-step-planning/SKILL.md` and install it at the supported user-level skill location.
+> Follow the repository's installation guidance. Verify the execution environment, Codex compatibility and existing authorized GitHub access. Retrieve the latest applicable authorized revision of `skills/optimon/SKILL.md` and install it at the supported user-level skill location.
 >
 > Inspect existing installations, preserve rollback copies outside skill discovery where needed, and reconcile conflicts before replacing anything. Verify exact installed content, source revision, ownership, skill discovery, canonical methodology and optional audit retrieval, and safe behavior using the verification checks below.
 >
@@ -96,7 +96,7 @@ For AI-assisted installation, open a local Codex conversation on the intended ma
 >
 > Report actual results, untested behavior, limitations and rollback instructions.
 
-Alternatively, manually copy the `skills/10-step-planning/` directory from an identified authorized repository revision into the supported user-level skill directory, following the same preflight, preservation and verification requirements. Do not overwrite existing content blindly.
+Alternatively, manually copy the `skills/optimon/` directory from an identified authorized repository revision into the supported user-level skill directory, following the same preflight, preservation and verification requirements. Do not overwrite existing content blindly. For a migration from `10-step-planning`, preserve a rollback copy outside skill discovery, verify the new `optimon` installation, and retire the old installation from discovery without leaving duplicate active skills.
 
 No global or repository-specific `AGENTS.md` changes are required by this design. If discovery or proactive suggestions prove unreliable, evaluate a minimal persistent trigger only after testing and separate authorization. Codex Cloud is a separate execution environment; verify skill support, eligibility, installation mechanism and source access before relying on it.
 
@@ -104,17 +104,18 @@ No global or repository-specific `AGENTS.md` changes are required by this design
 
 Open a fresh conversation in each intended environment. Try:
 
-- “Use the 10 steps to make a plan for a sample application. Do not execute it.”
+- “Use Optimon to make a plan for a sample application. Do not execute it.”
+- “Use the 10 steps to make a plan for a sample application. Do not execute it.” (legacy invocation)
 - “Apply the Cumulative Quality and Integrity Audit to two supplied hypothetical revisions.”
 - “Explain the difference between a Java class and an interface.”
 
-In Codex, also explicitly select `$10-step-planning` where supported.
+In Codex, also explicitly select `$optimon` where supported.
 
 Verify explicit and substantive planning requests, implied planning suggestions without unsolicited cycles, ordinary questions without unnecessary retrieval, revision and combination preservation, optional audit requests and suggestions, context reuse, revision refresh, unavailable-source recovery, project-specific conflicts, and no unauthorized implementation or corrective writes. Check actual interactive controls where supported and equivalent text alternatives otherwise. Use observable results, not self-reported compliance alone.
 
 The methodology also supports natural-language requests to create, edit, combine, simplify and validate plans. When planning or plan refinement is clearly implied but not yet requested, ChatGPT may offer a context-specific planning button where supported, or a concise text alternative. Explicit planning requests are handled directly. Planning buttons initiate planning only; they do not authorize implementation.
 
-Use `10 Steps: [action and scope]` for controls associated with the planning methodology and its optional audit, such as `10 Steps: Plan minimal integration`, `10 Steps: Audit cumulative quality`, and `10 Steps: Authorize README update`. Labels must distinguish planning, auditing, implementation authorization and recovery. The prefix identifies the methodology family, not a requirement to run another planning cycle. Use equivalent wording in text alternatives where appropriate.
+Use `Optimon: [action and scope]` for controls associated with the planning methodology and its optional audit, such as `Optimon: Plan minimal integration`, `Optimon: Audit cumulative quality`, and `Optimon: Authorize README update`. Labels must distinguish planning, auditing, implementation authorization and recovery. The prefix identifies the methodology family, not a requirement to run another planning cycle. Use equivalent wording in text alternatives where appropriate.
 
 ### Troubleshooting and Rollback
 
@@ -128,12 +129,14 @@ Repository preparation, installation, activation, source access and behavioral v
 
 ## Usage
 
+Optimon is the primary name. Legacy natural-language invocations such as “use the 10 steps,” “apply the 10 steps,” and “10-Step Planning Methodology” remain supported. Update explicit `$10-step-planning` references to `$optimon`; the old skill identifier is not an active duplicate skill.
+
 Provide the canonical source to an AI or enable authorized retrieval of the file from this repository. Identify the applicable Git revision, where verifiable, and specify the planning objective and constraints. For example:
 
-- Apply the 10-Step Planning Methodology to create a plan for this objective.
+- Apply the Optimon Planning Methodology to create a plan for this objective.
 - Apply the process to revise this existing plan, preserving unaffected requirements and decisions.
 - Apply the process to combine these plans into one coherent implementation plan.
-- Use the 10 steps to make a plan, or select `$10-step-planning` in a supported client with the skill installed.
+- Use Optimon to make a plan, or select `$optimon` in a supported client with the skill installed.
 - Apply the Cumulative Quality and Integrity Audit to the accessible successive revisions of this project.
 
 For direct integration into prompts, custom instructions, system instructions or runbooks, follow the canonical adaptation rules. Where space is limited, use a source-reference instruction only if the destination can retrieve the methodology. Disclose unavailable access rather than claiming canonical compliance.
@@ -159,7 +162,7 @@ The Custom Instructions and skill are prepared integration sources, not proof of
 <!--
 AI ONBOARDING — AI ASSISTANTS ONLY
 
-For applicable onboarding, initialization or installation verification, identify the target repository, branch, requested task and applicable revision. Retrieve the complete raw universal-ai-planning-process.md through authorized access for methodology use; retrieve cumulative-quality-and-integrity-audit.md only when an audit is requested or applicable, and chatgpt-custom-instructions.txt when integrating or verifying ChatGPT settings. Retrieve skills/10-step-planning/SKILL.md when verifying or maintaining the Codex integration. Consult Canonical Source, Installation, Usage and Optional Cumulative Audit above. Reuse verified context and report readiness, source revision, unavailable required sources and limitations when explicitly onboarding. A repository file does not prove settings activation or behavioral compliance.
+For applicable onboarding, initialization or installation verification, identify the target repository, branch, requested task and applicable revision. Retrieve the complete raw universal-ai-planning-process.md through authorized access for methodology use; retrieve cumulative-quality-and-integrity-audit.md only when an audit is requested or applicable, and chatgpt-custom-instructions.txt when integrating or verifying ChatGPT settings. Retrieve skills/optimon/SKILL.md when verifying or maintaining the Codex integration. Consult Canonical Source, Installation, Usage and Optional Cumulative Audit above. Reuse verified context and report readiness, source revision, unavailable required sources and limitations when explicitly onboarding. A repository file does not prove settings activation or behavioral compliance.
 
 Respect project-specific governing instructions and platform permissions. This README is navigational documentation, not a competing authority. Do not claim canonical compliance without retrieving the applicable source, invent missing evidence, initiate unrelated operations or infer write authorization from this guidance.
 -->
