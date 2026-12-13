@@ -64,7 +64,14 @@ When combining multiple plans, reconcile their objectives, requirements, depende
 
 ## 8. Simplify
 
-Seek the simplest sufficient plan that meets its objectives and valid requirements. Remove unnecessary complexity and duplication, retaining complexity only where its benefits justify it.
+Seek the simplest sufficient solution and implementation plan that meet all established objectives and valid requirements.
+
+Evaluate both:
+
+- **Solution simplicity:** Eliminate unnecessary components, dependencies, processes, configuration and operational complexity.
+- **Plan simplicity:** Consolidate overlapping steps, remove redundant content and streamline implementation, verification and user interaction.
+
+Integrate meaningful simplifications before finalization rather than deferring them to another planning cycle.
 
 When reapplying this process to an existing plan, perform a cumulative cleanup to:
 
@@ -75,9 +82,11 @@ When reapplying this process to an existing plan, perform a cumulative cleanup t
 
 If revision history is uncertain, assess the existing content without assuming previous execution.
 
-Adopt simplifications only when they preserve or improve quality, functionality, accuracy, reliability and existing safeguards.
+Adopt simplifications only when they preserve or improve quality, functionality, accuracy, completeness, reliability, reversibility and existing safeguards.
 
-Preserve meaningful improvements and retain the existing plan unchanged when no beneficial changes are justified.
+Preserve meaningful improvements. Retain the existing solution and plan when no beneficial simplifications are justified.
+
+Do not reduce complexity or length at the expense of necessary requirements, evidence or verification. Stop when further simplification offers no meaningful benefit or requires practical testing.
 
 ## 9. Validate
 
