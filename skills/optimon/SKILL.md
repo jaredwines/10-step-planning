@@ -19,6 +19,8 @@ This skill is a derived integration, not an independent methodology or source of
 
 ## Retrieve the applicable authoritative source
 
+Use authorized non-browser capabilities to retrieve Optimon sources. Do not use in-app browser control, Computer Use or browser automation for source retrieval or recovery, including as a fallback when authorized access is unavailable.
+
 1. Identify the applicable authorized revision (current default branch for new work unless a specific revision or governing contract applies). Prefer an available authorized GitHub connection to resolve and read the complete raw file at that revision. Report the applicable source revision when verifiable.
 2. Alternatively, use a verified Git checkout of the canonical repository and read the complete source at the identified commit, or use authorized HTTPS retrieval when permitted. Verify repository identity and revision; do not confuse another project's local files with these sources. Do not claim an offline or historical copy is current without evidence. Respect existing access, sandbox, credentials and network restrictions.
 3. Reuse complete verified sources while applicable; refresh when the revision changes or the current source needs verification. Retrieve only the planning source for planning and the audit source for audits; retrieve both only when the task actually requires both.
@@ -35,5 +37,7 @@ For audits, follow all seven stages and operating rules in the retrieved audit. 
 Use `Optimon: [action and scope]` for related controls, clearly distinguishing planning, auditing, implementation authorization and recovery. Examples: `Optimon: Plan a minimal integration`, `Optimon: Audit cumulative quality`, `Optimon: Authorize README update`. Provide an actual interactive control only where the host supports it; otherwise use a concise equivalent text request. When execution needs additional authorization, bind the approval to the exact proposed operation and scope. Planning buttons do not authorize implementation. Do not request redundant approval for already authorized work.
 
 Follow all applicable project-specific governing instructions, repository guidance (including AGENTS.md), platform permissions, protected workflows and safety requirements. Planning alone does not authorize execution. A skill or plugin installation grants no additional permissions. Never bypass access controls or modify sources, settings, permissions, network configuration, installed integrations or other projects merely to enable the methodology. Do not fabricate source access, evidence, execution, validation or persistence.
+
+For Optimon integration maintenance and verification, use authorized non-browser capabilities. Do not use in-app browser control, Computer Use or browser automation for these operations. When required settings or interface access is unavailable, provide a concise manual handoff or disclose the limitation. This does not prohibit ordinary web research or independently authorized project-specific execution methods; respect their governing instructions and permissions.
 
 Stop refinement when no meaningful improvement is justified or further progress requires practical testing. Report unresolved blockers and distinguish source checks, installation, activation and actual behavioral results.
