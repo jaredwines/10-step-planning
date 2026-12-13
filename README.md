@@ -2,6 +2,8 @@
 
 A reusable, platform-independent methodology for creating, editing, iterating, combining, simplifying and validating AI-assisted implementation plans.
 
+<p align="center"><a href="mascot/README.md"><img src="mascot/branding/optimon-mascot.png" alt="Optimon, the indigo and ivory digital beast mascot" width="160"></a></p>
+
 **AI onboarding and maintenance:** Provide this repository's URL to your AI assistant and request an applicable operation, such as "Use Optimon to make a plan," "Apply the Cumulative Quality and Integrity Audit," or "Review this repository’s README guidance."
 
 AI assistants should retrieve the complete raw Markdown of this README at its applicable authorized revision, including HTML comments, rather than relying only on the rendered page. Consult the applicable AI ONBOARDING and AI MAINTENANCE guidance, retrieve the relevant canonical sources, respect governing instructions and permissions, and disclose unavailable required sources.
@@ -35,8 +37,6 @@ If your AI assistant cannot retrieve the required raw Markdown, enable authorize
 | .gitignore | Common local system and editor artifacts |
 
 ## Mascot
-
-<img src="mascot/branding/optimon-mascot.png" alt="Optimon, the indigo and ivory digital beast mascot" width="160">
 
 Optimon is an original, unofficial fan-made Digimon character and the visual mascot of the Optimon Planning Methodology. Explore the [character and asset guide](mascot/README.md) or view the [collection overview](mascot/overview.png).
 
