@@ -13,6 +13,7 @@ If your AI assistant cannot retrieve the required raw Markdown, enable authorize
 ## Contents
 
 - [Repository Structure](#repository-structure)
+- [Mascot](#mascot)
 - [Canonical Source](#canonical-source)
 - [Planning Workflow](#planning-workflow)
 - [Installation](#installation) — [ChatGPT](#chatgpt-installation), [Codex](#codex-installation), [Verification](#installation-verification), [Troubleshooting and Rollback](#troubleshooting-and-rollback)
@@ -30,7 +31,14 @@ If your AI assistant cannot retrieve the required raw Markdown, enable authorize
 | [chatgpt-custom-instructions.txt](chatgpt-custom-instructions.txt) | Derived ChatGPT integration; not a competing governing source |
 | [skills/optimon/SKILL.md](skills/optimon/SKILL.md) | Reusable source-referenced planning and audit skill |
 | README.md | Human-facing usage and AI navigation |
+| [mascot/](mascot/README.md) | Optimon mascot artwork, character guide and collection overview |
 | .gitignore | Common local system and editor artifacts |
+
+## Mascot
+
+<img src="mascot/branding/optimon-mascot.png" alt="Optimon, the indigo and ivory digital beast mascot" width="160">
+
+Optimon is an original, unofficial fan-made Digimon character and the visual mascot of the Optimon Planning Methodology. Explore the [character and asset guide](mascot/README.md) or view the [collection overview](mascot/overview.png).
 
 ## Canonical Source
 
