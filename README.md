@@ -178,6 +178,14 @@ The audit has undergone conceptual review; independent behavioral testing remain
 
 Keep the methodology independent of individual projects. Use Git history to identify and recover revisions. Modify the canonical source only with explicit authorization, preserve valid requirements and safeguards, and verify saved content against the intended revision. Derived formats are not competing authoritative sources. Repository updates do not automatically authorize changes to downstream projects.
 
+**Codex Integration Management**
+
+Before applying or adopting the Universal Codex Integration Template, retrieve its complete current authoritative blacklist and verify the actual target repository's stable identity. Stop affected template work if excluded or unverified.
+
+Use https://github.com/jaredwines/universal-codex-integration-template for applicable Codex integration creation, improvement and maintenance. Retrieve codex-integration-template.md at its applicable authorized revision and follow its adaptation, preservation and verification requirements. Respect project-specific authority, permissions and safeguards.
+
+Retain existing integrations when no meaningful improvement is justified. Adoption does not independently authorize modifications or introduce a runtime dependency. Retrieve the template only for applicable integration work, not ordinary skill execution.
+
 ## Validation Status
 
 The methodology and audit have undergone conceptual review and an unblinded, same-conversation exercise covering ten successive planning cycles and ten cumulative audit scenarios. The reported findings matched the seeded expectations, but the same assistant generated and evaluated the scenarios; independent detection accuracy and operational reliability were not established. Independent AI compliance across models and conversations remains unverified. Repository access and remote read-back must be confirmed in the actual destination before storage is reported complete.
