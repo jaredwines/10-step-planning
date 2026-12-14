@@ -144,6 +144,20 @@ The methodology also supports natural-language requests to create, edit, combine
 
 Use `Optimon: [action and scope]` for controls associated with the planning methodology and its optional audit, such as `Optimon: Plan minimal integration`, `Optimon: Audit cumulative quality`, and `Optimon: Authorize README update`. Labels must distinguish planning, auditing, implementation authorization and recovery. The prefix identifies the methodology family, not a requirement to run another planning cycle. Use equivalent wording in text alternatives where appropriate.
 
+### Read-only Codex Onboarding
+
+Use this optional request in the intended native Codex environment when you want to establish Optimon's readiness without installing, updating or executing the methodology:
+
+> Initialize and verify Optimon using its authoritative repository at https://github.com/jaredwines/optimon.
+>
+> Follow the repository's current onboarding and Codex verification guidance. Verify the actual execution environment and user, project identity, applicable source revision, authorized source access, installed skill location and integrity, discovery where supported, capabilities, permissions and applicable project and machine safeguards. Retrieve the canonical planning methodology; retrieve the optional cumulative audit source only when applicable to the requested check. Distinguish observed readiness from untested behavior.
+>
+> Perform read-only onboarding using existing authorized GitHub access and local filesystem inspection. Do not use browser control, Computer Use or browser automation. Do not inspect ChatGPT settings, install, update, repair or remove integrations, modify files, repositories, settings, permissions or systems, or initiate a planning or audit cycle. Preserve existing instructions and integrations.
+>
+> Report verified capabilities, source revisions, operational readiness, individual verification results, limitations and any necessary separately authorized next steps.
+
+Reuse applicable installation verification evidence and check only what is needed for the requested onboarding. Do not repeat successful checks unnecessarily or require onboarding before ordinary planning or audit requests. Use the existing combined installation procedure for authorized changes and the standalone read-only verification procedure for independent installation checks. Onboarding does not grant write authorization or require UCIT retrieval during ordinary use.
+
 ### Troubleshooting and Rollback
 
 If a skill cannot be discovered, check the installed location, name, supported client version and account or environment eligibility. The skill contains instructions only: no MCP server, scripts, hooks, credentials, additional permissions or network configuration. Installation does not grant access to canonical sources; use an existing authorized GitHub connection, verified checkout, permitted HTTPS access or complete user-supplied source. Never weaken security restrictions to enable retrieval. Do not use in-app browser control, Computer Use or browser automation for Optimon source retrieval or recovery; disclose unavailable access and request authorized access or the applicable complete source. Ordinary web research and independently authorized project-specific execution methods remain subject to applicable governing instructions.
