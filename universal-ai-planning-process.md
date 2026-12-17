@@ -117,6 +117,10 @@ Include:
 
 If no meaningful changes are justified, retain the existing plan rather than unnecessarily rewriting it.
 
+End the plan with separate `## Summary` and `## Recommended next step (RNS)` sections. RNS means **Recommended next step**. In the RNS section, identify the concrete next action or bounded set of actions and any decision or separate authorization still needed. If no further action is warranted, say so.
+
+Recognize “Do the Recommended next steps,” “Do the RNS,” “do the rns” and equivalent wording case-insensitively as requests to carry out the latest applicable RNS actions. Treat the request as authorization for those clearly stated actions within the user's authority, subject to governing instructions and any explicitly reserved approval boundaries. Do not expand it to the entire plan or initiate another planning cycle. If the referenced RNS is unavailable, ambiguous, superseded or presents unresolved alternatives, clarify only what is necessary before dependent work. Do not infer missing decisions or treat the shorthand as blanket permission.
+
 When execution requires additional authorization, provide a clearly labeled interactive authorization control where supported, tied to the proposed operation and its scope. Otherwise, provide a concise authorization instruction. Avoid redundant approval requests for already authorized operations. Preserve all applicable authorization requirements, platform permissions and safeguards.
 
 ## Execution Rules
